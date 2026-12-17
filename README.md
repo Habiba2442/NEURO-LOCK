@@ -6,7 +6,7 @@ Digital DNA Security System
   <b>Protecting Digital Integrity Through SHA-256</b>
 </p>---
 
-📌 Project Overview
+** Project Overview
 
 NEURO-LOCK is a Digital Fingerprint Security System developed using 8086 Assembly Language.
 
@@ -16,7 +16,7 @@ By comparing the trusted fingerprint with the current fingerprint, NEURO-LOCK ca
 
 The project demonstrates fundamental concepts of data integrity, cryptographic hashing, tampering detection, and data recovery.
 
-🎯 Project Objectives
+** Project Objectives
 
 - Ensure data integrity using SHA-256.
 - Generate trusted digital fingerprints.
@@ -25,7 +25,7 @@ The project demonstrates fundamental concepts of data integrity, cryptographic h
 - Verify the integrity of backup data.
 - Restore original trusted data after tampering.
 
-⚙️ Key Features
+** Key Features
 
 Feature| Description
 Create| Creates a trusted copy of the original data and generates its SHA-256 fingerprint.
@@ -35,7 +35,7 @@ Detect| Compares current and trusted fingerprints to detect changes.
 Analyze| Identifies modified positions and displays original and modified values.
 Recover| Verifies the trusted backup and restores the original data.
 
-🔄 System Workflow
+** System Workflow
 
        CREATE
           |
@@ -70,7 +70,7 @@ Recover| Verifies the trusted backup and restores the original data.
               ▼
            RECOVER
 
-🔐 SHA-256 Implementation
+** SHA-256 Implementation
 
 NEURO-LOCK includes a SHA-256 implementation designed for the 8086 environment.
 
@@ -85,7 +85,7 @@ The implementation includes:
 
 A built-in self-test checks the SHA-256 implementation against the known digest of the input ""abc"".
 
-🛠️ Technologies Used
+** Technologies Used
 
 - 8086 Assembly Language
 - TASM (Turbo Assembler)
@@ -93,7 +93,7 @@ A built-in self-test checks the SHA-256 implementation against the known digest 
 - SHA-256 Cryptographic Hashing
 - Text-mode User Interface
 
-🖥️ User Interface
+** User Interface
 
 The system provides a text-mode interface containing:
 
@@ -103,7 +103,7 @@ The system provides a text-mode interface containing:
 - Interactive keyboard-based operations.
 - Security alerts and recovery messages.
 
-📂 Project Structure
+** Project Structure
 
 NEURO-LOCK/
 │
@@ -111,7 +111,7 @@ NEURO-LOCK/
 ├── NEURO_LOCK.asm
 └── screenshots/
 
-🚀 Getting Started
+** Getting Started
 
 1. Clone the repository:
    
@@ -123,7 +123,7 @@ NEURO-LOCK/
 
 4. Use the keyboard to interact with the system.
 
-🎮 Available Operations
+** Available Operations
 
 Key| Operation
 1| Create
@@ -133,7 +133,7 @@ Key| Operation
 5| Recover
 0| Exit
 
-🎓 Project Information
+** Project Information
 
 - Project Name: NEURO-LOCK
 - Domain: Cybersecurity & Data Integrity
