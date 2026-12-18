@@ -1,145 +1,240 @@
-🧬 NEURO-LOCK
+<h1 align="center">🧬 NEURO-LOCK</h1>
 
-Digital DNA Security System
+<h3 align="center">Digital DNA Security System</h3>
 
 <p align="center">
   <b>Protecting Digital Integrity Through SHA-256</b>
-</p>---
+</p>
 
-** Project Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-8086%20Assembly-blue?style=for-the-badge" alt="8086 Assembly">
+  <img src="https://img.shields.io/badge/Hashing-SHA--256-green?style=for-the-badge" alt="SHA-256">
+  <img src="https://img.shields.io/badge/Assembler-TASM-orange?style=for-the-badge" alt="TASM">
+  <img src="https://img.shields.io/badge/Platform-16--bit%20DOS-lightgrey?style=for-the-badge" alt="DOS">
+</p>
 
-NEURO-LOCK is a Digital Fingerprint Security System developed using 8086 Assembly Language.
+---
 
-The system uses the SHA-256 cryptographic hashing algorithm to generate digital fingerprints for protected data and verify its integrity.
+## 📑 Table of Contents
 
-By comparing the trusted fingerprint with the current fingerprint, NEURO-LOCK can detect simulated unauthorized modifications, identify affected data, and restore the original trusted data.
+- [Project Overview](#-project-overview)
+- [Project Objectives](#-project-objectives)
+- [Key Features](#️-key-features)
+- [System Workflow](#-system-workflow)
+- [SHA-256 Implementation](#-sha-256-implementation)
+- [Technologies Used](#️-technologies-used)
+- [User Interface](#️-user-interface)
+- [Project Structure](#-project-structure)
+- [Getting Started](#-getting-started)
+- [Available Operations](#-available-operations)
+- [Project Information](#-project-information)
 
-The project demonstrates fundamental concepts of data integrity, cryptographic hashing, tampering detection, and data recovery.
+---
 
-** Project Objectives
+## 📌 Project Overview
 
-- Ensure data integrity using SHA-256.
-- Generate trusted digital fingerprints.
-- Detect unauthorized data modifications.
-- Identify modified data positions.
-- Verify the integrity of backup data.
-- Restore original trusted data after tampering.
+**NEURO-LOCK** is a **Digital Fingerprint Security System** developed using **8086 Assembly Language**.
 
-** Key Features
+The system uses the **SHA-256** cryptographic hashing algorithm to generate digital fingerprints for protected data and verify its integrity.
 
-Feature| Description
-Create| Creates a trusted copy of the original data and generates its SHA-256 fingerprint.
-Monitor| Displays protected memory and fingerprint information.
-Tamper| Simulates unauthorized modifications to protected data.
-Detect| Compares current and trusted fingerprints to detect changes.
-Analyze| Identifies modified positions and displays original and modified values.
-Recover| Verifies the trusted backup and restores the original data.
+By comparing the **trusted fingerprint** with the **current fingerprint**, NEURO-LOCK can:
 
-** System Workflow
+- 🚨 Detect simulated unauthorized modifications
+- 🔎 Identify the affected data
+- ♻️ Restore the original trusted data
 
+The project demonstrates fundamental concepts of **data integrity**, **cryptographic hashing**, **tampering detection**, and **data recovery**.
+
+---
+
+## 🎯 Project Objectives
+
+- ✅ Ensure data integrity using SHA-256.
+- ✅ Generate trusted digital fingerprints.
+- ✅ Detect unauthorized data modifications.
+- ✅ Identify modified data positions.
+- ✅ Verify the integrity of backup data.
+- ✅ Restore original trusted data after tampering.
+
+---
+
+## ⚙️ Key Features
+
+| Feature | Description |
+|:--------|:------------|
+| **Create** | Creates a trusted copy of the original data and generates its SHA-256 fingerprint. |
+| **Monitor** | Displays protected memory and fingerprint information. |
+| **Tamper** | Simulates unauthorized modifications to protected data. |
+| **Detect** | Compares current and trusted fingerprints to detect changes. |
+| **Analyze** | Identifies modified positions and displays original and modified values. |
+| **Recover** | Verifies the trusted backup and restores the original data. |
+
+---
+
+## 🔄 System Workflow
+
+```mermaid
+flowchart TD
+    A([CREATE]) --> B[Trusted Data Copy]
+    B --> C[SHA-256 Hashing]
+    C --> D[MONITOR]
+    D --> E[Simulate Tamper]
+    E --> F[Recalculate Hash]
+    F --> G{Compare Hashes}
+    G -- MATCH --> H([✅ SECURE])
+    G -- MISMATCH --> I[🚨 DETECT]
+    I --> J[ANALYZE]
+    J --> K([♻️ RECOVER])
+```
+
+<details>
+<summary>📄 Text version of the workflow</summary>
+
+```text
        CREATE
           |
-          ▼
+          v
    TRUSTED DATA COPY
           |
-          ▼
+          v
     SHA-256 HASHING
           |
-          ▼
+          v
        MONITOR
           |
-          ▼
+          v
      SIMULATE TAMPER
           |
-          ▼
+          v
     RECALCULATE HASH
           |
-          ▼
+          v
      COMPARE HASHES
           |
-      ┌───┴───┐
-      ▼       ▼
+      +---+---+
+      v       v
     MATCH   MISMATCH
       |       |
-      ▼       ▼
+      v       v
     SECURE  DETECT
               |
-              ▼
+              v
            ANALYZE
               |
-              ▼
+              v
            RECOVER
+```
 
-** SHA-256 Implementation
+</details>
 
-NEURO-LOCK includes a SHA-256 implementation designed for the 8086 environment.
+---
+
+## 🔐 SHA-256 Implementation
+
+NEURO-LOCK includes a **SHA-256 implementation designed for the 8086 environment**.
 
 The implementation includes:
 
-- SHA-256 initial hash values.
-- 64 round constants.
-- Message padding.
-- Message schedule expansion.
-- Compression rounds.
-- Final 256-bit digest generation.
+- SHA-256 initial hash values
+- 64 round constants
+- Message padding
+- Message schedule expansion
+- Compression rounds
+- Final 256-bit digest generation
 
-A built-in self-test checks the SHA-256 implementation against the known digest of the input ""abc"".
+### 🧪 Built-in Self-Test
 
-** Technologies Used
+A built-in self-test checks the implementation against the known SHA-256 digest of the input `"abc"`:
 
-- 8086 Assembly Language
-- TASM (Turbo Assembler)
-- 16-bit DOS Environment
-- SHA-256 Cryptographic Hashing
-- Text-mode User Interface
+```text
+ba7816bf 8f01cfea 414140de 5dae2223
+b00361a3 96177a9c b410ff61 f20015ad
+```
 
-** User Interface
+---
+
+## 🛠️ Technologies Used
+
+- **8086 Assembly Language**
+- **TASM** (Turbo Assembler)
+- **16-bit DOS Environment**
+- **SHA-256** Cryptographic Hashing
+- **Text-mode User Interface**
+
+---
+
+## 🖥️ User Interface
 
 The system provides a text-mode interface containing:
 
-- System status display.
-- Protected memory visualization.
-- Trusted and current SHA-256 fingerprints.
-- Interactive keyboard-based operations.
-- Security alerts and recovery messages.
+- System status display
+- Protected memory visualization
+- Trusted and current SHA-256 fingerprints
+- Interactive keyboard-based operations
+- Security alerts and recovery messages
 
-** Project Structure
+---
 
+## 📂 Project Structure
+
+```text
 NEURO-LOCK/
 │
 ├── README.md
 ├── NEURO_LOCK.asm
 └── screenshots/
+```
 
-** Getting Started
+---
 
-1. Clone the repository:
-   
-   git clone YOUR_REPOSITORY_URL
+## 🚀 Getting Started
 
-2. Open the Assembly source file in a compatible TASM environment.
+### 1. Clone the repository
 
-3. Assemble and run the program in a 16-bit DOS environment.
+```bash
+git clone YOUR_REPOSITORY_URL
+cd NEURO-LOCK
+```
 
-4. Use the keyboard to interact with the system.
+### 2. Assemble and link (TASM)
 
-** Available Operations
+```bat
+tasm NEURO_LOCK.asm
+tlink NEURO_LOCK.obj
+```
 
-Key| Operation
-1| Create
-2| Monitor
-3| Tamper
-4| Detect
-5| Recover
-0| Exit
+### 3. Run
 
-** Project Information
+```bat
+NEURO_LOCK.exe
+```
 
-- Project Name: NEURO-LOCK
-- Domain: Cybersecurity & Data Integrity
-- Programming Language: 8086 Assembly
-- Hashing Algorithm: SHA-256
-- Development Environment: TASM / 16-bit DOS
+> 💡 **Tip:** On modern systems, run it inside **DOSBox** or any 16-bit DOS emulator.
+
+---
+
+## 🎮 Available Operations
+
+| Key | Operation |
+|:---:|:----------|
+| `1` | Create |
+| `2` | Monitor |
+| `3` | Tamper |
+| `4` | Detect |
+| `5` | Recover |
+| `0` | Exit |
+
+---
+
+## 🎓 Project Information
+
+| | |
+|:--|:--|
+| **Project Name** | NEURO-LOCK |
+| **Domain** | Cybersecurity & Data Integrity |
+| **Programming Language** | 8086 Assembly |
+| **Hashing Algorithm** | SHA-256 |
+| **Development Environment** | TASM / 16-bit DOS |
 
 ---
 
