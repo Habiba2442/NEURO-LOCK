@@ -28,6 +28,7 @@
 - [Getting Started](#-getting-started)
 - [Available Operations](#-available-operations)
 - [Project Information](#-project-information)
+- [Developed By](#-developed-by)
 
 ---
 
@@ -235,6 +236,18 @@ NEURO_LOCK.exe
 | **Programming Language** | 8086 Assembly |
 | **Hashing Algorithm** | SHA-256 |
 | **Development Environment** | TASM / 16-bit DOS |
+
+---
+
+## 👩‍💻 Developed By
+
+This project was developed by:
+
+| # | Name |
+|:-:|:-----|
+| 1 | **Rawan Eid Mohamed El-Gendy** (روان عيد محمد الجندي) |
+| 2 | **Habiba Tarek Ahmed Hamouda** (حبيبه طارق أحمد حموده) |
+| 3 | **Rahaf Mohamed Ahmed El-Sabahy** (رهف محمد أحمد الصباحي) |
 
 ---
 
