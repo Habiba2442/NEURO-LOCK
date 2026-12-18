@@ -1,6 +1,6 @@
 <h1 align="center">🧬 NEURO-LOCK</h1>
 
-<h3 align="center">Digital DNA Security System</h3>
+<h3 align="center">Digital Fingerprint Security System</h3>
 
 <p align="center">
   <b>Protecting Digital Integrity Through SHA-256</b>
